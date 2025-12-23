@@ -1,0 +1,304 @@
+.container {
+    padding-top: 10rem;
+    min-height: 100vh;
+    background: var(--bg-primary);
+    padding-bottom: 4rem;
+}
+
+.header {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 clamp(1.5rem, 5vw, 8rem);
+    margin-bottom: 6rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.title {
+    font-size: clamp(3rem, 10vw, 8rem);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 1rem;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.section {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 clamp(1.5rem, 5vw, 8rem);
+    margin-bottom: 8rem;
+}
+
+.sectionLabel {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--text-muted);
+    margin-bottom: 3rem;
+}
+
+/* Apps Grid */
+.appsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.appCard {
+    background: var(--bg-secondary);
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+}
+
+.appCard:hover {
+    transform: translateY(-8px);
+    border-color: var(--text-muted);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.appBanner {
+    height: 180px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bannerIcon {
+    font-size: 4rem;
+    filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.3));
+}
+
+.appContent {
+    padding: 1.5rem;
+}
+
+.appHeader {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.appIcon {
+    width: 60px;
+    height: 60px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.appInfo {
+    flex: 1;
+}
+
+.appName {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0 0 0.25rem 0;
+}
+
+.appCategory {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    margin: 0;
+}
+
+.appTagline {
+    font-size: 0.9375rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+    margin: 0 0 1.5rem 0;
+}
+
+.screenshots {
+    display: flex;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    overflow-x: auto;
+    padding-bottom: 0.5rem;
+}
+
+.screenshots::-webkit-scrollbar {
+    height: 4px;
+}
+
+.screenshots::-webkit-scrollbar-thumb {
+    background: var(--border-color);
+    border-radius: 2px;
+}
+
+.screenshot {
+    min-width: 90px;
+    height: 160px;
+    border-radius: 12px;
+    flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.appMeta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.metaItem {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+.viewProject {
+    font-size: 0.875rem;
+    color: var(--text-primary);
+    font-weight: 500;
+    transition: opacity 0.3s ease;
+}
+
+.appCard:hover .viewProject {
+    opacity: 0.7;
+}
+
+/* Websites Grid */
+.websitesGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 2rem;
+}
+
+.websiteCard {
+    background: var(--bg-secondary);
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+}
+
+.websiteCard:hover {
+    transform: translateY(-8px);
+    border-color: var(--text-muted);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.websiteBanner {
+    height: 220px;
+    position: relative;
+    overflow: hidden;
+}
+
+.bannerOverlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.websiteContent {
+    padding: 1.5rem;
+}
+
+.websiteHeader {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.websiteIcon {
+    width: 60px;
+    height: 60px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.websiteInfo {
+    flex: 1;
+}
+
+.websiteName {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0 0 0.25rem 0;
+}
+
+.websiteCategory {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    margin: 0;
+}
+
+.websiteDescription {
+    font-size: 0.9375rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+    margin: 0 0 1.5rem 0;
+}
+
+.websiteMeta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color);
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding-top: 6rem;
+    }
+
+    .appsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .websitesGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .appBanner {
+        height: 140px;
+    }
+
+    .bannerIcon {
+        font-size: 3rem;
+    }
+
+    .appIcon,
+    .websiteIcon {
+        width: 50px;
+        height: 50px;
+        font-size: 1.5rem;
+    }
+
+    .screenshot {
+        min-width: 80px;
+        height: 140px;
+    }
+
+    .websiteBanner {
+        height: 180px;
+    }
+}

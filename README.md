@@ -1,36 +1,76 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Interactive Portfolio
 
-## Getting Started
+A fully responsive, high-performance interactive portfolio website with smooth transitions and visually rich animations.
 
-First, run the development server:
+## 🚀 Features
+
+- **3D Animations**: Three.js powered 3D graphics with React Three Fiber
+- **Smooth Scrolling**: Lenis for buttery-smooth scroll experience
+- **Custom Cursor**: Magnetic cursor with trailing effects
+- **Audio Reactivity**: Background music that responds to scroll velocity
+- **Framer Motion**: Smooth page transitions and micro-animations
+- **Responsive Design**: Works beautifully on all devices
+
+## 🛠️ Tech Stack
+
+- **Framework**: Next.js 15 with App Router
+- **3D Graphics**: Three.js + React Three Fiber + Drei
+- **Animations**: Framer Motion + GSAP
+- **Scroll**: Lenis
+- **Audio**: Howler.js
+- **Styling**: CSS Modules
+- **Language**: TypeScript
+
+## 📦 Installation
+
+```bash
+npm install
+```
+
+## 🎵 Audio Setup
+
+To enable background music:
+1. Add your audio file to `public/audio/background.mp3`
+2. The music will automatically react to scroll velocity
+
+## 🎨 Customization
+
+### Colors
+Edit `src/app/globals.css` to change the color scheme:
+```css
+--bg-color: #050505;
+--primary-color: #00f0ff;
+--secondary-color: #7000ff;
+```
+
+### Content
+- **Hero**: Edit `src/components/sections/Hero.tsx`
+- **About**: Edit `src/components/sections/About.tsx`
+- **Projects**: Edit `src/components/sections/Projects.tsx`
+- **Contact**: Edit `src/components/sections/Contact.tsx`
+
+## 🚀 Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📝 Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## 🎯 Performance
 
-To learn more about Next.js, take a look at the following resources:
+- Optimized 3D rendering
+- Lazy loading for heavy components
+- Smooth 60fps animations
+- Minimal bundle size
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📄 License
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT

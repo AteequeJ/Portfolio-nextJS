@@ -1,0 +1,151 @@
+.section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: clamp(4rem, 10vh, 8rem) 0;
+}
+
+.container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 clamp(1.5rem, 5vw, 8rem);
+    width: 100%;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+.left {
+    position: sticky;
+    top: 8rem;
+}
+
+.title {
+    font-size: clamp(2rem, 6vw, 5rem);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+
+.right {
+    display: flex;
+    flex-direction: column;
+}
+
+.timeline {
+    position: relative;
+}
+
+.timelineItem {
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.timelineItem:last-child {
+    margin-bottom: 0;
+}
+
+.timelineMarker {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.timelineDot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--text-primary);
+    border: 2px solid var(--bg-primary);
+    box-shadow: 0 0 0 4px var(--border-color);
+    position: relative;
+    z-index: 2;
+    flex-shrink: 0;
+}
+
+.timelineLine {
+    width: 1px;
+    flex: 1;
+    background: var(--border-color);
+    margin-top: 0.5rem;
+}
+
+.timelineContent {
+    padding-bottom: 2rem;
+}
+
+.timelineYear {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--text-muted);
+    margin-bottom: 0.75rem;
+}
+
+.timelineRole {
+    font-size: clamp(1.25rem, 3vw, 1.75rem);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    margin: 0 0 0.5rem 0;
+}
+
+.timelineCompany {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+}
+
+.timelineDescription {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    margin: 0 0 1.5rem 0;
+}
+
+.achievementsList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.achievement {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    padding-left: 1.5rem;
+    position: relative;
+    line-height: 1.5;
+}
+
+.achievement::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--text-muted);
+}
+
+@media (max-width: 968px) {
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .left {
+        position: static;
+    }
+
+    .timelineItem {
+        grid-template-columns: 30px 1fr;
+        gap: 1.5rem;
+    }
+}
